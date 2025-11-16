@@ -1,4 +1,3 @@
-# DSA4213 
 # Financial News Sentiment and Weekly Stock-Return Forecasting: A Cross-Market Evaluation of FinBERT
 
 ## Overview
@@ -36,6 +35,15 @@ This project seeks to evaluate FinBERT's sentiment classification performance an
 - Collects headlines for individual stocks over approximately one year
 - **Platform:** Google Colab
 - **Output:** CSV files saved to `data/headlines/` folder (one per company)
+
+**`stock_prediction.ipynb`**
+- Applies FinBERT to scraped headlines for sentiment scoring
+- Aggregates weekly sentiment features and financial features for stocks from yahoo finance
+- Runs correlational and predictive explorations
+- Implements regression models to predict weekly stock returns using weekly sentiment index
+- **Platform:** Google Colab
+- Uses headlines from `data/headlines/` 
+
 
 ## Data Files
 Located in `data/` folder:
