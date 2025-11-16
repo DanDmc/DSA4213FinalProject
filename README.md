@@ -1,4 +1,3 @@
-# DSA4213 
 # Financial News Sentiment and Weekly Stock-Return Forecasting: A Cross-Market Evaluation of FinBERT
 
 ## Overview
